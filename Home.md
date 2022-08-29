@@ -16,7 +16,7 @@ from logpy import Logger
 create an instance of the logger class, completing all the requested params:
 
 ```
-from logpy import logger
+from logpy import Logger
 
 
 console = Logger(save_log=True, date_format="%Y-%m-%d", log_path=".", name="Loshad's logger")
