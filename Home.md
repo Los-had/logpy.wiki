@@ -37,7 +37,7 @@ the logs will be saved in the specified path in a `logs.log` file.
 ### error cases
 
 If any method raises a FileNotFoundError exception,<br>
-try running the init method, thta will create the file.
+try running the init method, that will create the file.
 ```
 from logpy import logger
 
